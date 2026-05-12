@@ -16,7 +16,7 @@ const utenti = ["Luca", "Marco", "Malware", "Anna"];
         }
     }
 
-    //ho sbaglito la chiusura e il termini della del ciclo
+    
    
 /*3. Somma i Numeri Positivi
 Calcola la somma totale solo dei numeri positivi presenti nell'array.*/
